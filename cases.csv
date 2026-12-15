@@ -1,0 +1,6 @@
+players,minimum,maximum,copies,expected
+2,2,4,1,True
+4,2,4,1,True
+1,2,4,1,False
+5,2,4,1,False
+3,2,4,0,False
